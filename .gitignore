@@ -1,0 +1,5 @@
+.env
+__pycache__
+.venv
+*.pub
+chave_dados_estacoes
