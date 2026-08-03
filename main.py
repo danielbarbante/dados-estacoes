@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import gzip
 import json
 import os
 import time
@@ -18,6 +19,7 @@ SGAA_BASE_URL = "https://sgaa.cemaden.gov.br/SGAA/rest"
 DEFAULT_REDE = "11"
 DATE_FORMAT = "%Y%m%d%H%M"
 MAX_CHUNK_DAYS = 30
+MAX_ACCOUNT_ROTATIONS = 30
 ENV_FILE = Path(__file__).with_name(".env")
 
 
@@ -56,6 +58,15 @@ def get_request_delay_seconds(default: int = 2) -> int:
     except ValueError:
         return default
     return max(0, delay)
+
+
+def get_account_cooldown_seconds(default: int = 60) -> int:
+    raw_value = os.getenv("ACCOUNT_COOLDOWN_SECONDS", str(default)).strip()
+    try:
+        seconds = int(raw_value)
+    except ValueError:
+        return default
+    return max(0, seconds)
 
 
 def prompt_text(message: str, default: Optional[str] = None, required: bool = True) -> str:
@@ -118,14 +129,24 @@ def http_request(
         with urllib.request.urlopen(request, timeout=timeout) as response:
             status = getattr(response, "status", response.getcode())
             response_headers = {key.lower(): value for key, value in response.headers.items()}
-            response_body = response.read()
+            response_body = _decode_body(response.read(), response_headers)
             time.sleep(request_delay_seconds)
             return status, response_headers, response_body
     except urllib.error.HTTPError as error:
         response_body = error.read() if hasattr(error, "read") else b""
         response_headers = {key.lower(): value for key, value in (error.headers or {}).items()}
+        response_body = _decode_body(response_body, response_headers)
         time.sleep(request_delay_seconds)
         return error.code, response_headers, response_body
+
+
+def _decode_body(body: bytes, response_headers: Dict[str, str]) -> bytes:
+    if response_headers.get("content-encoding", "").lower() == "gzip" and body:
+        try:
+            return gzip.decompress(body)
+        except OSError:
+            return body
+    return body
 
 
 def parse_json_payload(data: bytes) -> Any:
@@ -260,6 +281,9 @@ def fetch_stations_by_city(codibge: str, token: str, formato: str = "JSON") -> L
         url,
         headers={"token": token, "Accept": "application/json"},
     )
+    if status == 202:
+        return []
+
     if status != 200:
         message = body.decode("utf-8", errors="replace")
         raise RuntimeError(f"Falha ao buscar estações. HTTP {status}: {message}")
@@ -345,37 +369,77 @@ def fetch_pcd_data_chunk(
     return ChunkResult(rows=rows, headers=headers)
 
 
-def fetch_pcd_data_chunk_with_retry(
-    station_code: str,
-    start: datetime,
-    end: datetime,
-    token: str,
-    rede: str,
-    sensor: str,
-    refresh_token: Callable[[], str],
-) -> Tuple[ChunkResult, str]:
-    status_token = token
-    try:
-        result = fetch_pcd_data_chunk(station_code, start, end, status_token, rede, sensor)
-        return result, status_token
-    except RuntimeError as exc:
-        message = str(exc)
-        if "HTTP 401" not in message or "token" not in message.lower():
-            raise
+def _is_token_limit_error(exc: Exception) -> bool:
+    message = str(exc).lower()
+    return "http 401" in message and "token" in message
 
-    print("  Token rejeitado pelo serviço. Tentando renovar uma vez...")
-    status_token = refresh_token()
-    try:
-        result = fetch_pcd_data_chunk(station_code, start, end, status_token, rede, sensor)
-    except RuntimeError as exc:
-        message = str(exc).lower()
-        if "http 401" in message and "token" in message:
+
+class AccountRotator:
+    """Gerencia várias contas do CEMADEN (.env: EMAIL/PASSWORD, EMAIL2/PASSWORD2, ...),
+    alternando entre elas em ciclo sempre que a atual atingir o limite de acessos.
+    O limite parece ser temporário (a mesma conta volta a funcionar depois de um
+    tempo), então, ao completar uma volta por todas as contas sem sucesso, espera
+    `cooldown_seconds` antes de insistir de novo, em vez de desistir."""
+
+    def __init__(self, credentials: List[Tuple[str, str]], cooldown_seconds: Optional[int] = None):
+        if not credentials:
+            raise ValueError("Nenhuma credencial informada para o AccountRotator.")
+        self.credentials = credentials
+        self.cooldown_seconds = (
+            cooldown_seconds if cooldown_seconds is not None else get_account_cooldown_seconds()
+        )
+        self.index = 0
+        self.token = ""
+
+    def _refresh_current(self) -> str:
+        email, password = self.credentials[self.index]
+        token, expires_at = request_new_token(email, password)
+        try:
+            save_token_to_env(ENV_FILE, token, expires_at)
+        except Exception:
+            pass
+        os.environ["TOKEN"] = token
+        if expires_at:
+            os.environ["TOKEN_EXPIRY"] = expires_at.isoformat()
+        self.token = token
+        return token
+
+    def start(self) -> str:
+        email, password = self.credentials[self.index]
+        self.token = obtain_token(email, password)
+        return self.token
+
+    def rotate(self) -> str:
+        self.index = (self.index + 1) % len(self.credentials)
+        if self.index == 0:
+            print(
+                f"  Todas as contas foram tentadas nesta volta. Aguardando {self.cooldown_seconds}s "
+                "antes de tentar de novo (o limite do CEMADEN costuma ser temporário)..."
+            )
+            time.sleep(self.cooldown_seconds)
+        email, _ = self.credentials[self.index]
+        print(f"  Usando conta {self.index + 1}/{len(self.credentials)} ({email})...")
+        return self._refresh_current()
+
+
+def call_with_account_rotation(rotator: AccountRotator, request_fn: Callable[[str], Any]) -> Any:
+    attempts = 0
+    while True:
+        try:
+            return request_fn(rotator.token)
+        except RuntimeError as exc:
+            if not _is_token_limit_error(exc):
+                raise
+
+        attempts += 1
+        if attempts > MAX_ACCOUNT_ROTATIONS:
             raise RuntimeError(
-                "O token atingiu o limite de acessos permitido pelo CEMADEN. "
-                "Não há como contornar isso do lado do script; será necessário obter um novo token válido ou reduzir o volume de chamadas."
-            ) from exc
-        raise
-    return result, status_token
+                "Todas as contas configuradas no .env continuam sendo rejeitadas pelo CEMADEN "
+                f"após {MAX_ACCOUNT_ROTATIONS} tentativas de troca de conta. "
+                "Verifique se o serviço está disponível ou tente novamente mais tarde."
+            )
+        print("  Token rejeitado pelo serviço (limite de acessos atingido). Trocando de conta...")
+        rotator.rotate()
 
 
 def split_period(start: datetime, end: datetime, chunk_days: int = MAX_CHUNK_DAYS) -> List[Tuple[datetime, datetime]]:
@@ -439,17 +503,15 @@ def collect_data_for_period(
     station_code: str,
     start: datetime,
     end: datetime,
-    token: str,
+    rotator: AccountRotator,
     rede: str,
     sensor: str,
     retries: int,
-    refresh_token: Callable[[], str],
     writer: IncrementalCsvWriter,
     max_chunks: int = 0,
     progress: Optional[Dict[str, Any]] = None,
 ) -> int:
     total_rows = 0
-    current_token = token
 
     chunk_count = 0
     for chunk_start, chunk_end in split_period(start, end):
@@ -468,18 +530,10 @@ def collect_data_for_period(
                 f"Consultando {station_code} de {chunk_start.strftime(DATE_FORMAT)} até {chunk_end.strftime(DATE_FORMAT)} "
                 f"(tentativa {attempt}/{retries + 1})..."
             )
-            try:
-                result, current_token = fetch_pcd_data_chunk_with_retry(
-                    station_code,
-                    chunk_start,
-                    chunk_end,
-                    current_token,
-                    rede,
-                    sensor,
-                    refresh_token,
-                )
-            except RuntimeError:
-                raise
+            result = call_with_account_rotation(
+                rotator,
+                lambda tok: fetch_pcd_data_chunk(station_code, chunk_start, chunk_end, tok, rede, sensor),
+            )
 
             if result.rows:
                 writer.append(result.rows, result.headers)
@@ -542,13 +596,38 @@ def get_selected_stations(stations: Sequence[Station]) -> List[Station]:
         print("Opção inválida. Digite 1 ou 2.")
 
 
-def main() -> int:
-    load_env_file(ENV_FILE)
+def load_credentials() -> List[Tuple[str, str]]:
+    """Lê EMAIL/PASSWORD e, se presentes, contas extras EMAIL2/PASSWORD2,
+    EMAIL3/PASSWORD3 etc. do .env, para permitir alternar de conta quando uma
+    delas atingir o limite de acessos do CEMADEN."""
+    credentials: List[Tuple[str, str]] = []
 
     email = os.getenv("EMAIL", "").strip()
     password = os.getenv("PASSWORD", "").strip()
-    if not email or not password:
-        print("As variáveis EMAIL e PASSWORD precisam estar preenchidas em .env.")
+    if email and password:
+        credentials.append((email, password))
+
+    index = 2
+    while True:
+        email = os.getenv(f"EMAIL{index}", "").strip()
+        password = os.getenv(f"PASSWORD{index}", "").strip()
+        if not email or not password:
+            break
+        credentials.append((email, password))
+        index += 1
+
+    return credentials
+
+
+def main() -> int:
+    load_env_file(ENV_FILE)
+
+    credentials = load_credentials()
+    if not credentials:
+        print(
+            "As variáveis EMAIL e PASSWORD precisam estar preenchidas em .env "
+            "(opcionalmente, adicione EMAIL2/PASSWORD2, EMAIL3/PASSWORD3... para contas alternativas)."
+        )
         return 1
 
     print("Buscador de dados PED do CEMADEN")
@@ -579,24 +658,14 @@ def main() -> int:
 
     writer = IncrementalCsvWriter(output_path, resume=resume)
     progress: Dict[str, Any] = {}
+    rotator = AccountRotator(credentials)
 
     try:
-        token = obtain_token(email, password)
+        rotator.start()
 
-        def refresh_token() -> str:
-            nonlocal token
-            token, expires_at = request_new_token(email, password)
-            try:
-                save_token_to_env(ENV_FILE, token, expires_at)
-            except Exception:
-                pass
-            os.environ["TOKEN"] = token
-            if expires_at:
-                os.environ["TOKEN_EXPIRY"] = expires_at.isoformat()
-            print(f"Token renovado: {token_fingerprint(token)}")
-            return token
-
-        stations = fetch_stations_by_city(codibge, token, formato="JSON")
+        stations = call_with_account_rotation(
+            rotator, lambda tok: fetch_stations_by_city(codibge, tok, formato="JSON")
+        )
         selected_stations = get_selected_stations(stations)
 
         total_rows = 0
@@ -606,11 +675,10 @@ def main() -> int:
                 station_code=station.code,
                 start=start,
                 end=end,
-                token=token,
+                rotator=rotator,
                 rede=rede,
                 sensor=sensor,
                 retries=retries,
-                refresh_token=refresh_token,
                 writer=writer,
                 max_chunks=max_chunks,
                 progress=progress,
