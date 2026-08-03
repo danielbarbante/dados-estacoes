@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from io import StringIO
 from pathlib import Path
-from typing import Any, Callable, Dict, Iterable, List, Optional, Sequence, Tuple
+from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
 PED_BASE_URL = "https://sws.cemaden.gov.br/PED/rest"
 SGAA_BASE_URL = "https://sgaa.cemaden.gov.br/SGAA/rest"
@@ -392,10 +392,47 @@ def split_period(start: datetime, end: datetime, chunk_days: int = MAX_CHUNK_DAY
     return chunks
 
 
-def merge_rows(existing: List[Dict[str, Any]], new_rows: Iterable[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    for row in new_rows:
-        existing.append(row)
-    return existing
+class IncrementalCsvWriter:
+    """Grava linhas no CSV assim que chegam, para não perder dados já obtidos
+    caso a coleta seja interrompida (ex.: limite de token do CEMADEN)."""
+
+    def __init__(self, path: Path, resume: bool):
+        self.path = path
+        self.resume = resume
+        self._file_handle = None
+        self._writer: Optional[csv.DictWriter] = None
+        self._headers: List[str] = []
+
+    def _open(self, headers: List[str]) -> None:
+        if self.resume and self.path.exists() and self.path.stat().st_size > 0:
+            with self.path.open("r", encoding="utf-8-sig", newline="") as existing:
+                first_line = existing.readline()
+            self._headers = next(csv.reader([first_line])) if first_line else headers
+            self._file_handle = self.path.open("a", newline="", encoding="utf-8-sig")
+            self._writer = csv.DictWriter(self._file_handle, fieldnames=self._headers, extrasaction="ignore")
+        else:
+            self._headers = headers
+            self._file_handle = self.path.open("w", newline="", encoding="utf-8-sig")
+            self._writer = csv.DictWriter(self._file_handle, fieldnames=self._headers, extrasaction="ignore")
+            self._writer.writeheader()
+
+    def append(self, rows: List[Dict[str, Any]], headers: List[str]) -> None:
+        if not rows:
+            return
+        if self._writer is None:
+            self._open(headers)
+        for row in rows:
+            self._writer.writerow({header: row.get(header, "") for header in self._headers})
+        self._file_handle.flush()
+
+    @property
+    def has_data(self) -> bool:
+        return self._writer is not None
+
+    def close(self) -> None:
+        if self._file_handle:
+            self._file_handle.close()
+            self._file_handle = None
 
 
 def collect_data_for_period(
@@ -407,10 +444,11 @@ def collect_data_for_period(
     sensor: str,
     retries: int,
     refresh_token: Callable[[], str],
+    writer: IncrementalCsvWriter,
     max_chunks: int = 0,
-) -> Tuple[List[Dict[str, Any]], List[str]]:
-    all_rows: List[Dict[str, Any]] = []
-    all_headers: List[str] = []
+    progress: Optional[Dict[str, Any]] = None,
+) -> int:
+    total_rows = 0
     current_token = token
 
     chunk_count = 0
@@ -419,6 +457,10 @@ def collect_data_for_period(
         if max_chunks and chunk_count > max_chunks:
             print(f"  Limite de blocos por estação atingido ({max_chunks}). Pulando blocos restantes.")
             break
+        if progress is not None:
+            progress["station"] = station_code
+            progress["chunk_start"] = chunk_start
+            progress["chunk_end"] = chunk_end
         attempt = 0
         while True:
             attempt += 1
@@ -438,16 +480,11 @@ def collect_data_for_period(
                 )
             except RuntimeError:
                 raise
-            if result.headers and not all_headers:
-                all_headers = result.headers.copy()
-            elif result.headers:
-                for header in result.headers:
-                    if header not in all_headers:
-                        all_headers.append(header)
 
             if result.rows:
-                merge_rows(all_rows, result.rows)
-                print(f"  {len(result.rows)} linha(s) recebidas.")
+                writer.append(result.rows, result.headers)
+                total_rows += len(result.rows)
+                print(f"  {len(result.rows)} linha(s) recebidas e salvas em {writer.path.name}.")
                 break
 
             if attempt > retries:
@@ -456,24 +493,7 @@ def collect_data_for_period(
 
             print("  Resultado vazio. Tentando novamente...")
 
-    return all_rows, all_headers
-
-
-def write_csv(path: Path, rows: List[Dict[str, Any]], headers: List[str]) -> None:
-    if not headers and rows:
-        header_set: List[str] = []
-        for row in rows:
-            for key in row.keys():
-                if key not in header_set:
-                    header_set.append(key)
-        headers = header_set
-
-    with path.open("w", newline="", encoding="utf-8-sig") as file_handle:
-        writer = csv.DictWriter(file_handle, fieldnames=headers or [])
-        if headers:
-            writer.writeheader()
-            for row in rows:
-                writer.writerow({header: row.get(header, "") for header in headers})
+    return total_rows
 
 
 def pick_station(stations: Sequence[Station]) -> Station:
@@ -549,6 +569,17 @@ def main() -> int:
     output_name = prompt_text("Nome do arquivo CSV de saída", default=output_name_default)
     output_path = ensure_csv_extension(Path(output_name))
 
+    resume = False
+    if output_path.exists():
+        choice = prompt_text(
+            f"O arquivo {output_path} já existe. Deseja continuar acrescentando dados a ele? (s/n)",
+            default="s",
+        )
+        resume = choice.strip().lower().startswith("s")
+
+    writer = IncrementalCsvWriter(output_path, resume=resume)
+    progress: Dict[str, Any] = {}
+
     try:
         token = obtain_token(email, password)
 
@@ -568,12 +599,10 @@ def main() -> int:
         stations = fetch_stations_by_city(codibge, token, formato="JSON")
         selected_stations = get_selected_stations(stations)
 
-        rows: List[Dict[str, Any]] = []
-        headers: List[str] = []
-
+        total_rows = 0
         for station in selected_stations:
             print(f"\nEstação selecionada: {station.name} ({station.code})")
-            station_rows, station_headers = collect_data_for_period(
+            total_rows += collect_data_for_period(
                 station_code=station.code,
                 start=start,
                 end=end,
@@ -582,20 +611,28 @@ def main() -> int:
                 sensor=sensor,
                 retries=retries,
                 refresh_token=refresh_token,
+                writer=writer,
                 max_chunks=max_chunks,
+                progress=progress,
             )
-            rows.extend(station_rows)
-            for header in station_headers:
-                if header not in headers:
-                    headers.append(header)
 
-        write_csv(output_path, rows, headers)
-
-        print(f"\nArquivo gerado: {output_path.resolve()}")
-        print(f"Total de linhas exportadas: {len(rows)}")
+        writer.close()
+        print(f"\nArquivo gerado/atualizado: {output_path.resolve()}")
+        print(f"Total de linhas exportadas nesta execução: {total_rows}")
         return 0
     except Exception as exc:
-        print(f"Erro: {exc}")
+        writer.close()
+        print(f"\nErro: {exc}")
+        if writer.has_data:
+            print(f"Os dados já obtidos foram salvos em: {output_path.resolve()}")
+        chunk_start = progress.get("chunk_start")
+        if chunk_start:
+            print(
+                "Para continuar a coleta depois, rode o script novamente usando "
+                f"data/hora inicial = {chunk_start.strftime(DATE_FORMAT)}, a mesma data final e o mesmo "
+                f"nome de arquivo ({output_path.name}), respondendo 's' quando perguntado se deseja "
+                "continuar acrescentando dados a ele."
+            )
         return 1
 
 
