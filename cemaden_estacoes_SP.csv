@@ -1,0 +1,711 @@
+﻿uf,codibge_municipio,municipio,codigo_estacao,nome_estacao,id_tipoestacao
+SP,3500402,Águas da Prata,350040201A,G2-350040201A,1
+SP,3500402,Águas da Prata,350040202A,G2-350040202A,1
+SP,3500501,Águas de Lindóia,350050102A,Alexandre Gatolini,1
+SP,3500501,Águas de Lindóia,350050101A,Jardim São Francisco,1
+SP,3500600,Águas de São Pedro,350060001A,Centro,1
+SP,3501152,Alumínio,350115201H,Rio Pirajibu,3
+SP,3501608,Americana,350160801A,Vila Isabel,1
+SP,3501905,Amparo,350190503A,ETA Arcadas,1
+SP,3501905,Amparo,350190501A,ETE,1
+SP,3501905,Amparo,350190502A,Parque A. Batone,1
+SP,3502002,Analândia,350200201A,Analandia01,1
+SP,3502507,Aparecida,350250703A,Itaguacu,1
+SP,3502507,Aparecida,350250704A,Ponte Alta,1
+SP,3502507,Aparecida,350250701A,São Francisco,1
+SP,3502507,Aparecida,350250702A,São Roque,1
+SP,3502705,Apiaí,350270501A,Centro,1
+SP,3502705,Apiaí,350270502A,Pinheiros,1
+SP,3502705,Apiaí,350270503A,Sitio Dois Irmãos,1
+SP,3502754,Araçariguama,350275401A,Centro,1
+SP,3502903,Araçoiaba da Serra,350290301A,Centro,1
+SP,3503158,Arapeí,350315801A,Centro,1
+SP,3503208,Araraquara,350320801A,Centro,1
+SP,3503208,Araraquara,350320802A,Jardim Brasil,1
+SP,3503208,Araraquara,350320803A,Vila Independência,1
+SP,3503307,Araras,350330701A,Vila D. Rosa Zurita,1
+SP,3503505,Areias,350350501A,Policia Civil,1
+SP,3503802,Artur Nogueira,350380203A,Jardim Blumenau,1
+SP,3503802,Artur Nogueira,350380201A,Jardim Carolina III,1
+SP,3503802,Artur Nogueira,350380202A,Vista Alegre,1
+SP,3503901,Arujá,350390101A,Arujamerica,1
+SP,3504107,Atibaia,350410705A,Boa Vista,1
+SP,3504107,Atibaia,350410703A,Estrada dos Pintos,1
+SP,3504107,Atibaia,350410701A,Guaxinduva,1
+SP,3504107,Atibaia,350410704A,Itapetinga,1
+SP,3504107,Atibaia,350410706A,Jardim Maracana,1
+SP,3504107,Atibaia,350410702A,Jd. do Alvinópolis,1
+SP,3504503,Avaré,350450301A,Av Prof. Celso F Da Silva,1
+SP,3504503,Avaré,350450302A,Centro,1
+SP,3504503,Avaré,350450304A,Jardim Bom Sucesso II,1
+SP,3504503,Avaré,350450303A,Jurumirim,1
+SP,3504909,Bananal,350490901A,Centro,1
+SP,3505351,Barra do Chapéu,350535101A,Centro,1
+SP,3505401,Barra do Turvo,350540101A,Centro,1
+SP,3505708,Barueri,350570803A,Altos,1
+SP,3505708,Barueri,350570802A,Parque Imperial,1
+SP,3505708,Barueri,350570801A,Vila São Luiz,1
+SP,3506003,Bauru,350600303A,ETA Jd Ouro Verde,1
+SP,3506003,Bauru,350600304A,Jardim Ouro Verde,1
+SP,3506003,Bauru,350600307A,Parque São Geraldo,1
+SP,3506003,Bauru,350600302H,Rio Batalha,3
+SP,3506003,Bauru,350600306A,Tibiriça,1
+SP,3506003,Bauru,350600301A,Vila Industrial,1
+SP,3506003,Bauru,350600305A,Vila Universitária,1
+SP,3506359,Bertioga,350635902A,Jardim Lido,1
+SP,3506359,Bertioga,350635903A,Jardim Vista Linda,1
+SP,3506359,Bertioga,350635901A,Praia de Guaratuba,1
+SP,3506607,Biritiba Mirim,350660701A,Jardim Jungers,1
+SP,3507001,Boituva,350700101A,Jardim Amelia,1
+SP,3507100,Bom Jesus dos Perdões,350710001A,Centro,1
+SP,3507159,Bom Sucesso de Itararé,350715901A,Centro,1
+SP,3507605,Bragança Paulista,350760504A,Jardim Cedro,1
+SP,3507605,Bragança Paulista,350760502A,Jardim Júlio Mesquita,1
+SP,3507605,Bragança Paulista,350760501A,Jardim São José,1
+SP,3507605,Bragança Paulista,350760503A,Jardim São Miguel,1
+SP,3507605,Bragança Paulista,350760526H,Rio Lavapés,3
+SP,3507605,Bragança Paulista,350760505A,Água Comprida,1
+SP,3508405,Cabreúva,350840503A,Bananal,1
+SP,3508405,Cabreúva,350840501A,Centro,1
+SP,3508405,Cabreúva,350840502A,Jacaré,1
+SP,3508504,Caçapava,350850401A,Corpo de Bombeiros,1
+SP,3508603,Cachoeira Paulista,350860397H,HIDRO CAMPBELL (TESTES),3
+SP,3508603,Cachoeira Paulista,350860399H,LIM/INPE (TESTES),3
+SP,3508603,Cachoeira Paulista,350860301A,Sabesp,1
+SP,3508801,Cafelândia,350880101A,Av. Jacob Zucchi,1
+SP,3509007,Caieiras,350900704A,Jardim Marcelino,1
+SP,3509007,Caieiras,350900701A,Jardim Vera Tereza,1
+SP,3509007,Caieiras,350900705A,Parque das Esmeraldas,1
+SP,3509007,Caieiras,350900703H,Rio Juqueri,3
+SP,3509007,Caieiras,350900702A,Vila Angelica,1
+SP,3509205,Cajamar,350920501A,Ponunduva,1
+SP,3509205,Cajamar,350920502A,São Benedito,1
+SP,3509205,Cajamar,350920504A,Água Fria,1
+SP,3509254,Cajati,350925401A,Centro,1
+SP,3509254,Cajati,350925402A,Jacupiranguinha,1
+SP,3509502,Campinas,350950202A,Barão Geraldo,1
+SP,3509502,Campinas,350950233H,Barão Geraldo,3
+SP,3509502,Campinas,350950230H,Córrego Serafim,3
+SP,3509502,Campinas,350950208A,Jd das Bandeiras,1
+SP,3509502,Campinas,350950231H,Ribeirão das Cabras,3
+SP,3509502,Campinas,350950204A,Satélite Iris I,1
+SP,3509502,Campinas,350950205A,Sousas,1
+SP,3509502,Campinas,350950206A,Vila Aeroporto,1
+SP,3509601,Campo Limpo Paulista,350960102A,Avenida João Amato,1
+SP,3509601,Campo Limpo Paulista,350960101A,Estância,1
+SP,3509601,Campo Limpo Paulista,350960103A,Jardim São José,1
+SP,3509700,Campos do Jordão,350970006A,Alto da Boa Vista,1
+SP,3509700,Campos do Jordão,350970004A,Bela Vista,1
+SP,3509700,Campos do Jordão,350970013A,Capivari,1
+SP,3509700,Campos do Jordão,350970005A,Jaguaribe,1
+SP,3509700,Campos do Jordão,350970001G,Jd. Frei Orestes,10
+SP,3509700,Campos do Jordão,350970009A,Monte Carlo,1
+SP,3509700,Campos do Jordão,350970004H,Ribeirao Capivari,3
+SP,3509700,Campos do Jordão,350970006G,Sabesp - Vila Britânia,10
+SP,3509700,Campos do Jordão,350970001A,Vila Abernessia,1
+SP,3509700,Campos do Jordão,350970003G,Vila Albertina Rua F Centro,10
+SP,3509700,Campos do Jordão,350970004G,Vila Albertina Torre Vanguarda,10
+SP,3509700,Campos do Jordão,350970003A,Vila Cristina,1
+SP,3509908,Cananéia,350990801A,Centro,1
+SP,3509957,Canas,350995701A,Centro,1
+SP,3510302,Capela do Alto,351030201A,Centro,1
+SP,3510401,Capivari,351040101A,Jardim Elisa,1
+SP,3510401,Capivari,351040118H,Rio Capivari,3
+SP,3510500,Caraguatatuba,351050015A,Fazenda Serra Mar,1
+SP,3510500,Caraguatatuba,351050017A,Getuba,1
+SP,3510500,Caraguatatuba,351050014A,Indaiá,1
+SP,3510500,Caraguatatuba,351050020A,Jaraguá,1
+SP,3510500,Caraguatatuba,351050007A,Jardim Casa Branca,1
+SP,3510500,Caraguatatuba,351050018A,Jardim Casa Branca2,1
+SP,3510500,Caraguatatuba,351050010A,Martim de Sá,1
+SP,3510500,Caraguatatuba,351050012A,Massaguaçu,1
+SP,3510500,Caraguatatuba,351050019A,Massaguaçu2,1
+SP,3510500,Caraguatatuba,351050016A,Porto Novo2,1
+SP,3510500,Caraguatatuba,351050003A,Rio Claro,1
+SP,3510500,Caraguatatuba,351050011A,Rio do Ouro,1
+SP,3510500,Caraguatatuba,351050013A,Rio do Ouro2,1
+SP,3510500,Caraguatatuba,351050004A,Tabatinga,1
+SP,3510500,Caraguatatuba,351050005A,Tabatinga2,1
+SP,3510500,Caraguatatuba,351050008A,Tinga,1
+SP,3510609,Carapicuíba,351060901A,Altos da Santa Lúcia,1
+SP,3510609,Carapicuíba,351060902A,Vila Gustavo Correia,1
+SP,3511508,Cerquilho,351150801A,Centro,1
+SP,3511607,Cesário Lange,351160701A,Centro,1
+SP,3511706,Charqueada,351170601A,Base da GCM,1
+SP,3512209,Conchal,351220901A,Centro,1
+SP,3512308,Conchas,351230801A,Delegacia,1
+SP,3512407,Cordeirópolis,351240701A,Centro,1
+SP,3512704,Corumbataí,351270401A,Centro,1
+SP,3512803,Cosmópolis,351280301A,Parque Ester,1
+SP,3513009,Cotia,351300904A,Caucaia do Alto,1
+SP,3513009,Cotia,351300903A,Jardim Adelina,1
+SP,3513009,Cotia,351300901A,Monte Catine,1
+SP,3513009,Cotia,351300907A,Morro Grande,1
+SP,3513009,Cotia,351300905A,Parque Miguel Mirizola,1
+SP,3513009,Cotia,351300906H,Rio Cotia,3
+SP,3513009,Cotia,351300906A,Santa Isabel,1
+SP,3513405,Cruzeiro,351340501A,Centro,1
+SP,3513504,Cubatão,351350401A,Cota-200,1
+SP,3513504,Cubatão,351350402G,EE Duarte Caetano - Cota 200,10
+SP,3513504,Cubatão,351350404A,Jardim Casqueiro,1
+SP,3513504,Cubatão,351350402A,Parque Fernando Jorge,1
+SP,3513504,Cubatão,351350407A,Vila Esperança,1
+SP,3513603,Cunha,351360301A,ETA 1,1
+SP,3513603,Cunha,351360302A,ETA 2,1
+SP,3513801,Diadema,351380108A,Centro,1
+SP,3513801,Diadema,351380107A,Centro2,1
+SP,3513801,Diadema,351380101G,Elias Costa,10
+SP,3513801,Diadema,351380103A,Jardim Inamar,1
+SP,3513801,Diadema,351380104A,Jardim Santa Candida,1
+SP,3513801,Diadema,351380106A,Taboão,1
+SP,3514809,Eldorado,351480901A,Centro,1
+SP,3514809,Eldorado,351480902A,Meninos,1
+SP,3514908,Elias Fausto,351490801A,Centro,1
+SP,3515004,Embu das Artes,351500401A,Centro,1
+SP,3515004,Embu das Artes,351500403A,Itatuba,1
+SP,3515103,Embu-Guaçu,351510303A,Fazenda da Ilha,1
+SP,3515103,Embu-Guaçu,351510304A,Jardim Flórida,1
+SP,3515103,Embu-Guaçu,351510305A,Parque São Lucas,1
+SP,3515103,Embu-Guaçu,351510308H,Rio Embu-Guacu,3
+SP,3515103,Embu-Guaçu,351510302A,Vila Louro,1
+SP,3515152,Engenheiro Coelho,351515201A,Vila São Pedro,1
+SP,3515186,Espírito Santo do Pinhal,351518627H,Ribeirão dos Porcos,3
+SP,3515186,Espírito Santo do Pinhal,351518601A,Vila N.S. de Fatima,1
+SP,3515509,Fernandópolis,351550901A,Centro,1
+SP,3515707,Ferraz de Vasconcelos,351570701A,Centro,1
+SP,3515707,Ferraz de Vasconcelos,351570703A,Jardim Renata,1
+SP,3515707,Ferraz de Vasconcelos,351570702A,Pres. Castello Branco,1
+SP,3516200,Franca,351620001A,G2-351620001A,1
+SP,3516309,Francisco Morato,351630906A,Jardim Alegria,1
+SP,3516309,Francisco Morato,351630905A,Jardim Arpoador,1
+SP,3516309,Francisco Morato,351630904A,Jardim Primavera,1
+SP,3516309,Francisco Morato,351630902A,Jardim Vassouras,1
+SP,3516309,Francisco Morato,351630901A,Jardim Virgínia,1
+SP,3516309,Francisco Morato,351630903A,Parque Cento e Vinte,1
+SP,3516408,Franco da Rocha,351640804A,Jardim Luciana,1
+SP,3516408,Franco da Rocha,351640802A,Lago Azul,1
+SP,3516408,Franco da Rocha,351640801A,Parque Industrial,1
+SP,3516408,Franco da Rocha,351640803A,Parque Paulista,1
+SP,3516408,Franco da Rocha,351640809H,Rio Jundiai,3
+SP,3518305,Guararema,351830501A,Nogueira,1
+SP,3518404,Guaratinguetá,351840403A,Jardim Esperança,1
+SP,3518404,Guaratinguetá,351840401A,Jardim São Benedito,1
+SP,3518404,Guaratinguetá,351840402A,Parque Santa Luzia,1
+SP,3518701,Guarujá,351870114A,Balneário Pernambuco,1
+SP,3518701,Guarujá,351870119A,Cachoeira,1
+SP,3518701,Guarujá,351870108A,Corpo de Bombeiros,1
+SP,3518701,Guarujá,351870111A,Enseada,1
+SP,3518701,Guarujá,351870117A,Forte dos Andradas,1
+SP,3518701,Guarujá,351870102G,Jardim Albamar,10
+SP,3518701,Guarujá,351870121A,Jardim Helena Maria,1
+SP,3518701,Guarujá,351870120A,Jardim São Miguel,1
+SP,3518701,Guarujá,351870109A,Jardim das Palmas,1
+SP,3518701,Guarujá,351870107A,Morrinhos,1
+SP,3518701,Guarujá,351870115A,Pereque,1
+SP,3518701,Guarujá,351870116A,Pereque2,1
+SP,3518701,Guarujá,351870112A,Pereque3,1
+SP,3518701,Guarujá,351870113A,Santo Antonio,1
+SP,3518701,Guarujá,351870101G,Vila Baiana,10
+SP,3518701,Guarujá,351870118A,Vila Santo Antonio,1
+SP,3518800,Guarulhos,351880003A,Cidade Aracília,1
+SP,3518800,Guarulhos,351880006A,Cidade Soberana,1
+SP,3518800,Guarulhos,351880001A,Cumbica,1
+SP,3518800,Guarulhos,351880008A,Jardim Adriana,1
+SP,3518800,Guarulhos,351880002A,Jardim Nova Cidade,1
+SP,3518800,Guarulhos,351880005A,Vila Nova Bonsucesso,1
+SP,3519055,Holambra,351905501A,Centro,1
+SP,3519071,Hortolândia,351907101A,Jardim Santa Esmeralda,1
+SP,3519709,Ibiúna,351970901A,Rio do Una,1
+SP,3520202,Igaratá,352020201A,Sabesp,1
+SP,3520301,Iguape,352030101A,Rocio,1
+SP,3520301,Iguape,352030102A,Rua Major Rebello,1
+SP,3520400,Ilhabela,352040003A,Armação,1
+SP,3520400,Ilhabela,352040005A,Barra Velha,1
+SP,3520400,Ilhabela,352040002A,Centro,1
+SP,3520400,Ilhabela,352040004A,São Pedro,1
+SP,3520426,Ilha Comprida,352042601A,Balneário Meu Recanto,1
+SP,3520509,Indaiatuba,352050901A,Fatec,1
+SP,3521002,Iperó,352100201A,Centro,1
+SP,3521101,Ipeúna,352110101A,Centro,1
+SP,3521200,Iporanga,352120001A,Centro,1
+SP,3521408,Iracemápolis,352140801A,Centro,1
+SP,3522109,Itanhaém,352210905A,Balneário Gaivota,1
+SP,3522109,Itanhaém,352210904A,Centro,1
+SP,3522109,Itanhaém,352210906A,Gaivota,1
+SP,3522109,Itanhaém,352210902A,Nossa Senhora Sion,1
+SP,3522109,Itanhaém,352210901A,São Fernando,1
+SP,3522158,Itaoca,352215801A,Centro,1
+SP,3522208,Itapecerica da Serra,352220803A,Embu Mirim,1
+SP,3522208,Itapecerica da Serra,352220802A,Jacira,1
+SP,3522208,Itapecerica da Serra,352220801A,Potuverá,1
+SP,3522307,Itapetininga,352230705A,Bairro do Alto,1
+SP,3522307,Itapetininga,352230701A,Centro,1
+SP,3522307,Itapetininga,352230704A,Chapadinho,1
+SP,3522307,Itapetininga,352230706A,Conceição,1
+SP,3522307,Itapetininga,352230707A,Rechan,1
+SP,3522307,Itapetininga,352230719H,Ribeirao Ponte Alta,3
+SP,3522307,Itapetininga,352230703A,Rio Branco,1
+SP,3522307,Itapetininga,352230702A,Vila Belo Horizonte,1
+SP,3522505,Itapevi,352250503A,Chacara Vitapolis,1
+SP,3522505,Itapevi,352250502A,Vila Santa Rita,1
+SP,3522604,Itapira,352260401A,Santa Cruz,1
+SP,3522653,Itapirapuã Paulista,352265301A,Centro,1
+SP,3523107,Itaquaquecetuba,352310701A,Jardim Luciana,1
+SP,3523107,Itaquaquecetuba,352310705A,Parque Ecologico,1
+SP,3523107,Itaquaquecetuba,352310706A,Residencial Scaffibi II,1
+SP,3523107,Itaquaquecetuba,352310704A,Ribeiro,1
+SP,3523107,Itaquaquecetuba,352310702A,Sabesp Reservatório CR4,1
+SP,3523107,Itaquaquecetuba,352310708A,Vila Bartira,1
+SP,3523206,Itararé,352320601A,G2-352320601A,1
+SP,3523206,Itararé,352320602A,G2-352320602A,1
+SP,3523206,Itararé,352320603A,G2-352320603A,1
+SP,3523305,Itariri,352330501A,Ana Dias,1
+SP,3523305,Itariri,352330502A,Centro,1
+SP,3523404,Itatiba,352340401A,Bairro da Ponte,1
+SP,3523909,Itu,352390905A,Centro,1
+SP,3523909,Itu,352390902A,Cidade Nova,1
+SP,3523909,Itu,352390903A,Fazenda Chocolate,1
+SP,3523909,Itu,352390906A,Sitio N. S. de Lourdes,1
+SP,3523909,Itu,352390901A,Vila Leis,1
+SP,3524006,Itupeva,352400601A,Guacuri,1
+SP,3524006,Itupeva,352400603A,Parque dos Cafezais,1
+SP,3524006,Itupeva,352400602A,Santa Fé,1
+SP,3524402,Jacareí,352440201A,São João,1
+SP,3524600,Jacupiranga,352460001A,Pindauba,1
+SP,3524600,Jacupiranga,352460002A,Vila Elias,1
+SP,3524709,Jaguariúna,352470901A,Delegacia de Policia,1
+SP,3524907,Jambeiro,352490701A,Centro,1
+SP,3525003,Jandira,352500302A,Centro,1
+SP,3525003,Jandira,352500301A,Parque das Iglesias,1
+SP,3525201,Jarinu,352520101A,Esplanada do Carmo,1
+SP,3525300,Jaú,352530002A,Jardim Novo Horizonte,1
+SP,3525300,Jaú,352530003A,Jardim Pedro Ometto,1
+SP,3525300,Jaú,352530001A,Jardim Sanzovo,1
+SP,3525300,Jaú,352530011H,Rio Jau,3
+SP,3525508,Joanópolis,352550801A,Cachoeira,1
+SP,3525508,Joanópolis,352550802A,Cancam,1
+SP,3525508,Joanópolis,352550804A,Centro,1
+SP,3525508,Joanópolis,352550803A,Sabia Uma,1
+SP,3525854,Jumirim,352585401A,Centro,1
+SP,3525904,Jundiaí,352590404A,Fazenda Grande,1
+SP,3525904,Jundiaí,352590402A,Jardim Florestal,1
+SP,3525904,Jundiaí,352590403A,Jardim Santa Gertrudes,1
+SP,3525904,Jundiaí,352590401A,Jardim Tamoio,1
+SP,3525904,Jundiaí,352590420H,Rio Jundiai,3
+SP,3525904,Jundiaí,352590405A,Roseira,1
+SP,3526100,Juquiá,352610001A,Vila Florindo,1
+SP,3526209,Juquitiba,352620901A,Centro,1
+SP,3526308,Lagoinha,352630802A,ETA Sabesp,1
+SP,3526407,Laranjal Paulista,352640701A,Centro,1
+SP,3526605,Lavrinhas,352660501A,Centro,1
+SP,3526704,Leme,352670401A,Centro,1
+SP,3526902,Limeira,352690204A,Campos Elíseos,1
+SP,3526902,Limeira,352690202A,Centro,1
+SP,3526902,Limeira,352690201A,Distrito Tatu,1
+SP,3526902,Limeira,352690205A,Jardim Lagoa Nova,1
+SP,3526902,Limeira,352690203A,Nossa Senhora das Dores,1
+SP,3526902,Limeira,352690212H,Rio Tatu,3
+SP,3527009,Lindóia,352700901A,Jardim Lindoia,1
+SP,3527108,Lins,352710813H,Corrego Campestre,3
+SP,3527207,Lorena,352720702A,Novo Horizonte,1
+SP,3527207,Lorena,352720701A,Policia Militar,1
+SP,3527207,Lorena,352720721H,Rio Mandi,3
+SP,3527306,Louveira,352730601A,Delegacia de Policia,1
+SP,3528403,Mairinque,352840301A,Centro,1
+SP,3528403,Mairinque,352840302A,Dona Catarina,1
+SP,3528403,Mairinque,352840303A,Recanto dos Eucaliptos,1
+SP,3528502,Mairiporã,352850204A,Apolinário,1
+SP,3528502,Mairiporã,352850203A,Estrada da Roseira,1
+SP,3528502,Mairiporã,352850202A,Vila Nova Juqueri,1
+SP,3529005,Marília,352900503A,Aeroporto,1
+SP,3529005,Marília,352900501A,Avenida Carlos Artencio,1
+SP,3529005,Marília,352900502A,Nova Marilia,1
+SP,3529005,Marília,352900504A,Realengo,1
+SP,3529401,Mauá,352940103A,Feital,1
+SP,3529401,Mauá,352940105G,Feital,10
+SP,3529401,Mauá,352940106A,Jardim Anchieta,1
+SP,3529401,Mauá,352940105A,Jardim Capuava,1
+SP,3529401,Mauá,352940104A,Jardim Oratório,1
+SP,3529401,Mauá,352940109A,Jardim Paranavai,1
+SP,3529401,Mauá,352940107G,Jardim Zaira - Deise,10
+SP,3529401,Mauá,352940106G,Jardim Zaira VI,10
+SP,3529401,Mauá,352940103G,Jardim Zaira VIII,10
+SP,3529401,Mauá,352940104G,Parque Boa Esperança,10
+SP,3529401,Mauá,352940108A,Parque das Américas,1
+SP,3529401,Mauá,352940107A,Vila Carlina,1
+SP,3529401,Mauá,352940101G,Vila Magini,10
+SP,3529906,Miracatu,352990601A,Kamaiti,1
+SP,3529906,Miracatu,352990602A,Rua Valdemar Lopes,1
+SP,3530607,Mogi das Cruzes,353060705A,Jd Santos Dummond,1
+SP,3530607,Mogi das Cruzes,353060704A,Jundiapeba,1
+SP,3530607,Mogi das Cruzes,353060701A,Vila Andrade,1
+SP,3530607,Mogi das Cruzes,353060702A,Vila São Paulo,1
+SP,3530706,Mogi Guaçu,353070601A,Jd Novo II,1
+SP,3530805,Mogi Mirim,353080501A,Jd. 31 de Março,1
+SP,3530904,Mombuca,353090401A,Centro,1
+SP,3531100,Mongaguá,353110001A,Agenor de Campos,1
+SP,3531100,Mongaguá,353110002A,Agua Branca,1
+SP,3531100,Mongaguá,353110003A,Centro,1
+SP,3531100,Mongaguá,353110004A,Jardim Praia Grande,1
+SP,3531209,Monte Alegre do Sul,353120901A,Centro,1
+SP,3531704,Monteiro Lobato,353170401A,Centro,1
+SP,3531803,Monte Mor,353180304A,Jardim Paviotti,1
+SP,3531803,Monte Mor,353180303A,Parque Imperial,1
+SP,3531803,Monte Mor,353180302A,Rod Conego C S Pires,1
+SP,3531803,Monte Mor,353180301A,Santa Cruz,1
+SP,3532009,Morungaba,353200901A,Centro,1
+SP,3532306,Natividade da Serra,353230601A,Policia Militar,1
+SP,3532405,Nazaré Paulista,353240501A,ETA Sabesp,1
+SP,3533403,Nova Odessa,353340301A,Centro,1
+SP,3534401,Osasco,353440101A,Centro,1
+SP,3534401,Osasco,353440122H,Corrego Bussocaba,3
+SP,3534401,Osasco,353440102A,Jaguaribe,1
+SP,3534401,Osasco,353440104A,Quitauna,1
+SP,3534401,Osasco,353440103A,Rochdale,1
+SP,3534401,Osasco,353440105A,Santa Fé,1
+SP,3534906,Pacaembu,353490601A,Avenida Espanha,1
+SP,3535606,Paraibuna,353560601A,ETA,1
+SP,3536000,Parapuã,353600001A,Rua Sergipe,1
+SP,3536208,Pariquera-Açu,353620801A,Centro,1
+SP,3536505,Paulínia,353650501A,João Aranha,1
+SP,3536802,Pedra Bela,353680201A,Centro,1
+SP,3537107,Pedreira,353710704A,Santa Clara,1
+SP,3537107,Pedreira,353710703A,Vale Verde,1
+SP,3537107,Pedreira,353710702A,Vila Santo Antonio,1
+SP,3537206,Pedro de Toledo,353720601A,Centro,1
+SP,3537206,Pedro de Toledo,353720602A,Vila Sorocabana,1
+SP,3537503,Pereiras,353750301A,Centro,1
+SP,3537602,Peruíbe,353760202A,Centro,1
+SP,3537602,Peruíbe,353760201A,Jardim Veneza,1
+SP,3537602,Peruíbe,353760203A,Parque do Trevo,1
+SP,3537800,Piedade,353780001A,Sabesp,1
+SP,3538006,Pindamonhangaba,353800601A,Policia Militar,1
+SP,3538204,Pinhalzinho,353820401A,Centro,1
+SP,3538501,Piquete,353850101A,Batalhão de Polícia,1
+SP,3538600,Piracaia,353860001A,Caras,1
+SP,3538600,Piracaia,353860002A,Garagem da PM,1
+SP,3538709,Piracicaba,353870901A,Vila Rezende,1
+SP,3539103,Pirapora do Bom Jesus,353910301A,Centro,1
+SP,3539806,Poá,353980601A,Vila Julia,1
+SP,3540507,Porangaba,354050701A,Centro,1
+SP,3540606,Porto Feliz,354060601A,Centro,1
+SP,3540754,Potim,354075401A,Policia Militar,1
+SP,3541000,Praia Grande,354100002G,ALICE GEOTEC,10
+SP,3541000,Praia Grande,354100001A,Alice,1
+SP,3541000,Praia Grande,354100002A,Portinho,1
+SP,3541000,Praia Grande,354100004G,Xixová Geotec,10
+SP,3541653,Quadra,354165301A,Centro,1
+SP,3541901,Queluz,354190101A,Centro,1
+SP,3542107,Rafard,354210701A,Centro,1
+SP,3542305,Redenção da Serra,354230501A,Escritorio Sabesp,1
+SP,3542602,Registro,354260202A,Centro,1
+SP,3542602,Registro,354260204A,Centro2,1
+SP,3542602,Registro,354260205A,Jardim Caicara,1
+SP,3542602,Registro,354260201A,Registro,1
+SP,3542602,Registro,354260203A,Vila São Francisco,1
+SP,3542800,Ribeira,354280001A,Centro,1
+SP,3543253,Ribeirão Grande,354325301A,Centro,1
+SP,3543303,Ribeirão Pires,354330305A,Colonia,1
+SP,3543303,Ribeirão Pires,354330301G,EGEO Ribeirão Pires,10
+SP,3543303,Ribeirão Pires,354330301A,Ouro fino,1
+SP,3543303,Ribeirão Pires,354330302A,Pilar Velho,1
+SP,3543303,Ribeirão Pires,354330304A,Quarta Divisão,1
+SP,3543303,Ribeirão Pires,354330303A,Represa,1
+SP,3543303,Ribeirão Pires,354330307A,Vila Mortari,1
+SP,3543402,Ribeirão Preto,354340204A,Bonfim,1
+SP,3543402,Ribeirão Preto,354340203A,Centro,1
+SP,3543402,Ribeirão Preto,354340205A,Distrito Norte,1
+SP,3543402,Ribeirão Preto,354340207A,Jardim Progresso,1
+SP,3543402,Ribeirão Preto,354340201A,Jardim São José,1
+SP,3543402,Ribeirão Preto,354340202A,Jd Prof. Antonio Palocci,1
+SP,3543402,Ribeirão Preto,354340224H,Ribeirao Preto,3
+SP,3543402,Ribeirão Preto,354340206A,Vila Mariana,1
+SP,3543907,Rio Claro,354390701A,Jardim Conduta,1
+SP,3543907,Rio Claro,354390702A,Jardim Inocoop,1
+SP,3543907,Rio Claro,354390703A,Jardim Santa Maria,1
+SP,3543907,Rio Claro,354390704A,Vila Operária,1
+SP,3544004,Rio das Pedras,354400401A,Centro,1
+SP,3544103,Rio Grande da Serra,354410303A,Centro,1
+SP,3544103,Rio Grande da Serra,354410305A,Maria Joana,1
+SP,3544103,Rio Grande da Serra,354410301A,Parque América,1
+SP,3544103,Rio Grande da Serra,354410302A,Vila Lopes,1
+SP,3544103,Rio Grande da Serra,354410304A,Vila Niwa,1
+SP,3544103,Rio Grande da Serra,354410301G,Vila São João,10
+SP,3544301,Roseira,354430101A,Delegacia de Policia,1
+SP,3545001,Salesópolis,354500101A,Ponte Nova,1
+SP,3545159,Saltinho,354515901A,Centro,1
+SP,3545209,Salto,354520901A,Vila Nova,1
+SP,3545308,Salto de Pirapora,354530801A,Sabesp,1
+SP,3545803,Santa Bárbara d'Oeste,354580301A,Jardim Pantano,1
+SP,3545803,Santa Bárbara d'Oeste,354580328H,Ribeirao dos Toledos,3
+SP,3546009,Santa Branca,354600901A,Centro,1
+SP,3546702,Santa Gertrudes,354670201A,Centro,1
+SP,3546801,Santa Isabel,354680101A,Recanto imperial,1
+SP,3547007,Santa Maria da Serra,354700701A,Centro,1
+SP,3547304,Santana de Parnaíba,354730403A,Alphaville,1
+SP,3547304,Santana de Parnaíba,354730404A,Cidade São Pedro,1
+SP,3547304,Santana de Parnaíba,354730402A,Cururuquara,1
+SP,3547304,Santana de Parnaíba,354730405A,Jardim Nina (Fazendinha),1
+SP,3547304,Santana de Parnaíba,354730407A,Jardim Parnaiba,1
+SP,3547304,Santana de Parnaíba,354730401A,Refugio dos Bandeirantes,1
+SP,3547809,Santo André,354780916A,Borda do Campo,1
+SP,3547809,Santo André,354780905A,Cidade São Jorge,1
+SP,3547809,Santo André,354780914A,Humaitá,1
+SP,3547809,Santo André,354780918A,Jardim Ipanema,1
+SP,3547809,Santo André,354780907A,Jardim Rina,1
+SP,3547809,Santo André,354780905G,João Dias,10
+SP,3547809,Santo André,354780913A,Paranapiacaba,1
+SP,3547809,Santo André,354780910A,Paraíso,1
+SP,3547809,Santo André,354780902A,Parque Andreense,1
+SP,3547809,Santo André,354780906G,Parque Gerassi,10
+SP,3547809,Santo André,354780909A,Parque Miami,1
+SP,3547809,Santo André,354780919A,Parque Novo Oratório,1
+SP,3547809,Santo André,354780906A,Parque das Nações,1
+SP,3547809,Santo André,354780903G,Riviera,10
+SP,3547809,Santo André,354780908A,Santa Terezinha,1
+SP,3547809,Santo André,354780901A,Vila Bastos,1
+SP,3547809,Santo André,354780904A,Vila Curuça,1
+SP,3547809,Santo André,354780915A,Vila João Ramalho,1
+SP,3547809,Santo André,354780911A,Vila Príncipe de Gales,1
+SP,3547809,Santo André,354780912A,Vila Suiça,1
+SP,3547809,Santo André,354780903A,Vila Vitória,1
+SP,3548005,Santo Antônio de Posse,354800501A,Jd. Vila Rica,1
+SP,3548203,Santo Antônio do Pinhal,354820301A,Centro,1
+SP,3548500,Santos,354850015A,Bom retiro,1
+SP,3548500,Santos,354850008G,Caminho - Monte Serrat,10
+SP,3548500,Santos,354850009A,Caruara,1
+SP,3548500,Santos,354850006A,Chico de Paula,1
+SP,3548500,Santos,354850002G,EE Emílio Justo - Vila Progresso,10
+SP,3548500,Santos,354850010A,Estuario,1
+SP,3548500,Santos,354850006G,HUVET - Morro Marapé,10
+SP,3548500,Santos,354850013A,Morro de São Bento,1
+SP,3548500,Santos,354850003G,Nicho VI - Monte Serrat,10
+SP,3548500,Santos,354850012A,Nova Cintra,1
+SP,3548500,Santos,354850008A,Ponta da Praia,1
+SP,3548500,Santos,354850009G,Sabesp - Morro José Menino,10
+SP,3548500,Santos,354850007G,Sabesp - Morro São Bento,10
+SP,3548500,Santos,354850011A,Saboó,1
+SP,3548500,Santos,354850004G,Seminário - Morro Nova Cintra,10
+SP,3548500,Santos,354850014A,Sitio das Neves,1
+SP,3548500,Santos,354850005A,Vila Mathias,1
+SP,3548609,São Bento do Sapucaí,354860901A,Centro,1
+SP,3548708,São Bernardo do Campo,354870808A,Areião,1
+SP,3548708,São Bernardo do Campo,354870818A,Baeta Neves,1
+SP,3548708,São Bernardo do Campo,354870804G,Brazilia Tondi de Lima,10
+SP,3548708,São Bernardo do Campo,354870812A,Cooperativa,1
+SP,3548708,São Bernardo do Campo,354870819A,Demarchi,1
+SP,3548708,São Bernardo do Campo,354870801G,ETA Rio Grande,10
+SP,3548708,São Bernardo do Campo,354870807A,Jardim Calux,1
+SP,3548708,São Bernardo do Campo,354870806A,Jardim Industrial,1
+SP,3548708,São Bernardo do Campo,354870802A,Jardim Laura,1
+SP,3548708,São Bernardo do Campo,354870805A,Jardim Leblon,1
+SP,3548708,São Bernardo do Campo,354870803A,Jardim Silvina,1
+SP,3548708,São Bernardo do Campo,354870815A,Nossa Sra. De Fátima,1
+SP,3548708,São Bernardo do Campo,354870804A,Nucleo Santa Cruz,1
+SP,3548708,São Bernardo do Campo,354870803G,Palmira Grassioto,10
+SP,3548708,São Bernardo do Campo,354870809A,Parque Imigrantes,1
+SP,3548708,São Bernardo do Campo,354870820A,Parque Selecta,1
+SP,3548708,São Bernardo do Campo,354870816A,Riacho Grande,1
+SP,3548708,São Bernardo do Campo,354870811A,Rudge Ramos,1
+SP,3548708,São Bernardo do Campo,354870810A,Vila Esperança,1
+SP,3548708,São Bernardo do Campo,354870821A,Vila Mussolini,1
+SP,3548708,São Bernardo do Campo,354870822A,Vila São Pedro,1
+SP,3548708,São Bernardo do Campo,354870814A,Vila Vitória,1
+SP,3548807,São Caetano do Sul,354880704A,Barcelona,1
+SP,3548807,São Caetano do Sul,354880701A,Centro,1
+SP,3548807,São Caetano do Sul,354880702A,Ceramica,1
+SP,3548807,São Caetano do Sul,354880703A,Maua,1
+SP,3548906,São Carlos,354890603A,Agua Vermelha,1
+SP,3548906,São Carlos,354890602A,Cidade Jardim,1
+SP,3548906,São Carlos,354890601A,Jardim São Paulo,1
+SP,3549607,São José do Barreiro,354960701A,Delegacia de Policia Civil,1
+SP,3549805,São José do Rio Preto,354980501A,Jardim Nazareth,1
+SP,3549805,São José do Rio Preto,354980502A,Jardim Novo Aeroporto,1
+SP,3549805,São José do Rio Preto,354980503A,Parque Ecológico Educativo,1
+SP,3549805,São José do Rio Preto,354980504A,São Francisco,1
+SP,3549904,São José dos Campos,354990406A,Altos Vila Paiva,1
+SP,3549904,São José dos Campos,354990405A,Chacara Boa Vista,1
+SP,3549904,São José dos Campos,354990407A,Freitas,1
+SP,3549904,São José dos Campos,354990402A,Jardim Altos de Santana,1
+SP,3549904,São José dos Campos,354990404A,Jardim Jussara,1
+SP,3549904,São José dos Campos,354990410A,Jardim São Leopoldo,1
+SP,3549904,São José dos Campos,354990401A,Rio comprido,1
+SP,3549904,São José dos Campos,354990499C,Testes Acqua - PIT SJC,5
+SP,3549904,São José dos Campos,354990499A,Testes Pluvio Ativa - PIT SJC,1
+SP,3549904,São José dos Campos,354990494A,Testes Pluvio DualBASE 94 - PIT SJC,1
+SP,3549904,São José dos Campos,354990403A,Vila Cândida,1
+SP,3549953,São Lourenço da Serra,354995302A,Paiol do Meio,1
+SP,3550001,São Luiz do Paraitinga,355000101A,COMDEC,1
+SP,3550308,São Paulo,355030831A,AC Almeida Lima,1
+SP,3550308,São Paulo,355030833A,AC Central de SP,1
+SP,3550308,São Paulo,355030811A,AC Santana,1
+SP,3550308,São Paulo,355030822B,Avenida Oratório,1
+SP,3550308,São Paulo,355030879A,Avenida Tucuruvi,1
+SP,3550308,São Paulo,355030844A,Barro Branco,1
+SP,3550308,São Paulo,355030819A,Boa Esperança,1
+SP,3550308,São Paulo,355030846A,Butantã,1
+SP,3550308,São Paulo,355030867A,C.E.U Parelheiros,1
+SP,3550308,São Paulo,355030850A,CEU São Rafael,1
+SP,3550308,São Paulo,355030802A,COHAB Inácio Monteiro,1
+SP,3550308,São Paulo,355030886A,Cangaíba,1
+SP,3550308,São Paulo,355030889A,Capão Redondo,1
+SP,3550308,São Paulo,355030863A,Capão Redondo2,1
+SP,3550308,São Paulo,355030857A,Centro,1
+SP,3550308,São Paulo,355030810A,Chacara Dona Olivia,1
+SP,3550308,São Paulo,355030852A,Cidade Dutra,1
+SP,3550308,São Paulo,355030806B,Cidade Líder,1
+SP,3550308,São Paulo,355030820A,Cidade Tiradentes,1
+SP,3550308,São Paulo,355030806A,Cidade Tiradentes 2,1
+SP,3550308,São Paulo,355030876A,Ermelino Matarazzo,1
+SP,3550308,São Paulo,355030872A,Freguesia do Ó,1
+SP,3550308,São Paulo,355030880A,Iguatemi,1
+SP,3550308,São Paulo,355030845A,Interlagos,1
+SP,3550308,São Paulo,355030871A,Ipiranga,1
+SP,3550308,São Paulo,355030881A,Itaim Paulista,1
+SP,3550308,São Paulo,355030818A,Itaquera2,1
+SP,3550308,São Paulo,355030828A,Jabaquara,1
+SP,3550308,São Paulo,355030870A,Jabaquara,1
+SP,3550308,São Paulo,355030897A,Jaguaré,1
+SP,3550308,São Paulo,355030851A,Jaraguá,1
+SP,3550308,São Paulo,355030824A,Jardim Angela,1
+SP,3550308,São Paulo,355030885A,Jardim Anhanguera,1
+SP,3550308,São Paulo,355030899A,Jardim Eledy,1
+SP,3550308,São Paulo,355030813A,Jardim Guapira,1
+SP,3550308,São Paulo,355030856A,Jardim Imperador,1
+SP,3550308,São Paulo,355030896A,Jardim João XXIII,1
+SP,3550308,São Paulo,355030855A,Jardim Nossa S. Aparecida,1
+SP,3550308,São Paulo,355030817A,Jardim Paraná,1
+SP,3550308,São Paulo,355030801A,Jardim Paulistano,1
+SP,3550308,São Paulo,355030832A,Jardim Previdência,1
+SP,3550308,São Paulo,355030898A,Jardim Romano,1
+SP,3550308,São Paulo,355030843A,Jardim Santa Lucrécia,1
+SP,3550308,São Paulo,355030816A,Jardim Sapopemba,1
+SP,3550308,São Paulo,355030809A,Jardim São Luis,1
+SP,3550308,São Paulo,355030875A,Jardim São Roberto,1
+SP,3550308,São Paulo,355030827B,Jardim Valparaiso,1
+SP,3550308,São Paulo,355030858A,Jardim Vera Cruz,1
+SP,3550308,São Paulo,355030807A,Jardim dos Alamos,1
+SP,3550308,São Paulo,355030801B,José Bonifácio,1
+SP,3550308,São Paulo,355030884A,Lajeado,1
+SP,3550308,São Paulo,355030878A,Lapa,1
+SP,3550308,São Paulo,355030860A,Limão,1
+SP,3550308,São Paulo,355030812A,Luz,1
+SP,3550308,São Paulo,355030826A,Mooca,1
+SP,3550308,São Paulo,355030894A,Parque Morumbi,1
+SP,3550308,São Paulo,355030861A,Pedreira,1
+SP,3550308,São Paulo,355030866A,Penha3,1
+SP,3550308,São Paulo,355030873A,Perus,1
+SP,3550308,São Paulo,355030853A,Pinheiros,1
+SP,3550308,São Paulo,355030895A,Pirajussara,1
+SP,3550308,São Paulo,355030838A,Residencial Cocaia,1
+SP,3550308,São Paulo,355030834A,Santo Amaro Paulista,1
+SP,3550308,São Paulo,355030808B,Senai Pirituba,1
+SP,3550308,São Paulo,355030868A,Subprefeitura de Itaquera,1
+SP,3550308,São Paulo,355030803A,São João Clímaco,1
+SP,3550308,São Paulo,355030864A,São Mateus,1
+SP,3550308,São Paulo,355030848A,São Miguel Paulista,1
+SP,3550308,São Paulo,355030859A,Vila Aricanduva,1
+SP,3550308,São Paulo,355030820B,Vila Babilônia,1
+SP,3550308,São Paulo,355030849A,Vila Carrão,1
+SP,3550308,São Paulo,355030808A,Vila Clementino,1
+SP,3550308,São Paulo,355030865A,Vila Constância,1
+SP,3550308,São Paulo,355030877A,Vila Formosa,1
+SP,3550308,São Paulo,355030822A,Vila Leopoldina,1
+SP,3550308,São Paulo,355030854A,Vila Maria,1
+SP,3550308,São Paulo,355030869A,Vila Prudente,1
+SP,3550308,São Paulo,355030847A,Vila Rubi,1
+SP,3550308,São Paulo,355030814A,Vila das Belezas,1
+SP,3550407,São Pedro,355040701A,Portal das Flores,1
+SP,3550605,São Roque,355060501A,Centro,1
+SP,3550704,São Sebastião,355070408A,Baraqueçaba,1
+SP,3550704,São Sebastião,355070402A,Barra do Una,1
+SP,3550704,São Sebastião,355070414A,Boicucanga,1
+SP,3550704,São Sebastião,355070419A,Boicucanga2,1
+SP,3550704,São Sebastião,355070406A,Camburi,1
+SP,3550704,São Sebastião,355070404A,Enseada,1
+SP,3550704,São Sebastião,355070409A,Itatinga,1
+SP,3550704,São Sebastião,355070403A,Jaraguá,1
+SP,3550704,São Sebastião,355070410A,Juquehy,1
+SP,3550704,São Sebastião,355070411A,Juquehy2,1
+SP,3550704,São Sebastião,355070416A,Maresias,1
+SP,3550704,São Sebastião,355070407A,Morro do Abrigo,1
+SP,3550704,São Sebastião,355070412A,Pauba,1
+SP,3550704,São Sebastião,355070405A,Pontal da Cruz,1
+SP,3550704,São Sebastião,355070415A,Portao Grande,1
+SP,3550704,São Sebastião,355070418A,Praia Grande,1
+SP,3550704,São Sebastião,355070420A,Praia das Cigarras,1
+SP,3550704,São Sebastião,355070413A,Toque Toque Pequeno,1
+SP,3551009,São Vicente,355100902A,Jardim Rio Branco,1
+SP,3551009,São Vicente,355100903G,Morro Barbosas,10
+SP,3551009,São Vicente,355100904G,Morro Itararé,10
+SP,3551009,São Vicente,355100905G,Morro Voturuá,10
+SP,3551009,São Vicente,355100906G,Paranapuã,10
+SP,3551009,São Vicente,355100904A,Parque Prainha,1
+SP,3551009,São Vicente,355100901A,Vila Margarida,1
+SP,3551603,Serra Negra,355160301A,EEAT ESTANCIA DA SERRA,1
+SP,3551702,Sertãozinho,355170201A,G2-355170201A,1
+SP,3551702,Sertãozinho,355170202A,G2-355170202A,1
+SP,3551702,Sertãozinho,355170203A,G2-355170203A,1
+SP,3551702,Sertãozinho,355170204A,G2-355170204A,1
+SP,3551702,Sertãozinho,355170205A,G2-355170205A,1
+SP,3551801,Sete Barras,355180101A,Centro,1
+SP,3551801,Sete Barras,355180102A,Vila São João,1
+SP,3552007,Silveiras,355200701A,Centro,1
+SP,3552106,Socorro,355210601A,ETA,1
+SP,3552205,Sorocaba,355220509A,Aparecidinha,1
+SP,3552205,Sorocaba,355220504A,Brigadeiro Tobias,1
+SP,3552205,Sorocaba,355220503A,Cerrado,1
+SP,3552205,Sorocaba,355220510A,Jardim Saira,1
+SP,3552205,Sorocaba,355220505A,Morros,1
+SP,3552205,Sorocaba,355220508A,Retiro São João,1
+SP,3552205,Sorocaba,355220514H,Rio Una,3
+SP,3552205,Sorocaba,355220506A,Éden,1
+SP,3552403,Sumaré,355240304A,Jardim Basilicata,1
+SP,3552403,Sumaré,355240302A,Nova Veneza,1
+SP,3552403,Sumaré,355240315H,Rio Quilombo,3
+SP,3552403,Sumaré,355240301A,Vila Miranda,1
+SP,3552502,Suzano,355250203A,Cidade Miguel Badra,1
+SP,3552502,Suzano,355250201A,Jardim Amazonas,1
+SP,3552502,Suzano,355250202A,TabaMarajoara,1
+SP,3552809,Taboão da Serra,355280902A,Jardim São Judas,1
+SP,3552809,Taboão da Serra,355280901A,Jardim Vila Sônia,1
+SP,3552809,Taboão da Serra,355280904A,Parque Assunção,1
+SP,3553500,Tapiraí,355350001A,Polícia Militar,1
+SP,3554003,Tatuí,355400301A,Centro,1
+SP,3554102,Taubaté,355410201A,Policia Militar,1
+SP,3554508,Tietê,355450801A,Delegacia,1
+SP,3554656,Torre de Pedra,355465601A,Centro,1
+SP,3554805,Tremembé,355480501A,ETA,1
+SP,3554953,Tuiuti,355495301A,Centro,1
+SP,3555406,Ubatuba,355540621A,Almada,1
+SP,3555406,Ubatuba,355540618A,Araribá,1
+SP,3555406,Ubatuba,355540616A,Centro,1
+SP,3555406,Ubatuba,355540622A,Centro 2,1
+SP,3555406,Ubatuba,355540606A,Estufa II,1
+SP,3555406,Ubatuba,355540611A,Figueira,1
+SP,3555406,Ubatuba,355540603A,Ipiranguinha,1
+SP,3555406,Ubatuba,355540614A,Itamambuca,1
+SP,3555406,Ubatuba,355540607A,Lagoinha,1
+SP,3555406,Ubatuba,355540617A,Marafunda,1
+SP,3555406,Ubatuba,355540619A,Maranduba,1
+SP,3555406,Ubatuba,355540610A,Parque dos Ministérios,1
+SP,3555406,Ubatuba,355540613A,Perequê-Açu,1
+SP,3555406,Ubatuba,355540623A,Perequê-Mirim,1
+SP,3555406,Ubatuba,355540615A,Picinguaba,1
+SP,3555406,Ubatuba,355540609A,Poruba,1
+SP,3555406,Ubatuba,355540602A,Praia Dura,1
+SP,3555406,Ubatuba,355540604A,Praia do Lazaro,1
+SP,3555406,Ubatuba,355540616H,Rio Grande,3
+SP,3555406,Ubatuba,355540605A,Sertão da Quina,1
+SP,3555406,Ubatuba,355540601A,Tenório,1
+SP,3555406,Ubatuba,355540612A,Ubatumirim,1
+SP,3556206,Valinhos,355620601A,Vila São Sebastião,1
+SP,3556354,Vargem,355635401A,SP036,1
+SP,3556404,Vargem Grande do Sul,355640401A,Centro,1
+SP,3556404,Vargem Grande do Sul,355640429H,Corrego Santana,3
+SP,3556453,Vargem Grande Paulista,355645301A,Jardim Betânia,1
+SP,3556503,Várzea Paulista,355650301A,COMDEC,1
+SP,3556503,Várzea Paulista,355650302A,Vila Real,1
+SP,3556701,Vinhedo,355670101A,Centro,1
+SP,3557006,Votorantim,355700601A,Centro,1
+SP,3557303,Estiva Gerbi,355730301A,Centro,1
