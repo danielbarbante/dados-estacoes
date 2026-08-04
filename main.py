@@ -21,6 +21,11 @@ DATE_FORMAT = "%Y%m%d%H%M"
 MAX_CHUNK_DAYS = 30
 MAX_ACCOUNT_ROTATIONS = 30
 ENV_FILE = Path(__file__).with_name(".env")
+# Limite documentado pelo CEMADEN: 12 requisições/min para usuário externo
+# (180/min para parceiros do centro). 5s entre requisições mantém o uso
+# dentro do limite de usuário externo; parceiros podem reduzir via
+# REQUEST_DELAY_SECONDS no .env.
+DEFAULT_REQUEST_DELAY_SECONDS = 5
 
 
 @dataclass
@@ -51,7 +56,7 @@ def load_env_file(path: Path) -> None:
         os.environ[key.strip()] = value.strip().strip('"').strip("'")
 
 
-def get_request_delay_seconds(default: int = 2) -> int:
+def get_request_delay_seconds(default: int = DEFAULT_REQUEST_DELAY_SECONDS) -> int:
     raw_value = os.getenv("REQUEST_DELAY_SECONDS", str(default)).strip()
     try:
         delay = int(raw_value)
